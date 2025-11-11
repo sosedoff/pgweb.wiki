@@ -30,7 +30,7 @@ database = "rds-database-name"
 host = "ec2-111-111-111-111.compute-1.amazonaws.com"
 user = "ec2-user"
 key = "/path/to/key-file"
-key_password = "key-file-password"
+keypassword = "key-file-password"
 ``` 
 
 To keep your config short, you can also just define a url:
